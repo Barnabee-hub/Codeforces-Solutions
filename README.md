@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 190 | 25 |
+| 198 | 25 |
 
 ---
 
@@ -15,28 +15,28 @@
 - [*special](#special) (1)
 - [Uncategorized](#uncategorized) (8)
 - [binary search](#binary-search) (11)
-- [bitmasks](#bitmasks) (6)
-- [brute force](#brute-force) (33)
-- [combinatorics](#combinatorics) (4)
+- [bitmasks](#bitmasks) (7)
+- [brute force](#brute-force) (34)
+- [combinatorics](#combinatorics) (6)
 - [constructive algorithms](#constructive-algorithms) (17)
 - [data structures](#data-structures) (14)
-- [dfs and similar](#dfs-and-similar) (7)
-- [dp](#dp) (12)
-- [dsu](#dsu) (2)
-- [games](#games) (2)
+- [dfs and similar](#dfs-and-similar) (9)
+- [dp](#dp) (14)
+- [dsu](#dsu) (3)
+- [games](#games) (3)
 - [geometry](#geometry) (3)
-- [graphs](#graphs) (6)
-- [greedy](#greedy) (54)
+- [graphs](#graphs) (7)
+- [greedy](#greedy) (58)
 - [hashing](#hashing) (3)
-- [implementation](#implementation) (90)
-- [math](#math) (47)
+- [implementation](#implementation) (91)
+- [math](#math) (52)
 - [number theory](#number-theory) (3)
 - [shortest paths](#shortest-paths) (3)
-- [sortings](#sortings) (25)
+- [sortings](#sortings) (26)
 - [strings](#strings) (35)
 - [ternary search](#ternary-search) (1)
-- [trees](#trees) (4)
-- [two pointers](#two-pointers) (9)
+- [trees](#trees) (6)
+- [two pointers](#two-pointers) (11)
 
 ---
 
@@ -81,6 +81,7 @@
 |---|---------|------------|----------|
 | 242E | [XOR on Segment](https://codeforces.com/contest/242/problem/E) | 2000 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/242/E%20-%20XOR%20on%20Segment/solution.cpp) |
 | 1829C | [Mr. Perfectly Fine](https://codeforces.com/contest/1829/problem/C) | 800 | [C++17 (GCC 7-32)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1829/C%20-%20Mr.%20Perfectly%20Fine/solution.cpp) |
+| 1843C | [Sum in Binary Tree](https://codeforces.com/contest/1843/problem/C) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1843/C%20-%20Sum%20in%20Binary%20Tree/solution.cpp) |
 | 1915A | [Odd One Out](https://codeforces.com/contest/1915/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1915/A%20-%20Odd%20One%20Out/solution.cpp) |
 | 1915B | [Not Quite Latin Square](https://codeforces.com/contest/1915/problem/B) | 800 | [C++17 (GCC 7-32)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1915/B%20-%20Not%20Quite%20Latin%20Square/solution.cpp) |
 | 2094E | [Boneca Ambalabu](https://codeforces.com/contest/2094/problem/E) | 1200 | [C++17 (GCC 7-32)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/2094/E%20-%20Boneca%20Ambalabu/solution.cpp) |
@@ -123,12 +124,15 @@
 | 2182B | [New Year Cake](https://codeforces.com/contest/2182/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/2182/B%20-%20New%20Year%20Cake/solution.cpp) |
 | 2182C | [Production of Snowmen](https://codeforces.com/contest/2182/problem/C) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/2182/C%20-%20Production%20of%20Snowmen/solution.cpp) |
 | 2193A | [DBMB and the Array](https://codeforces.com/contest/2193/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/2193/A%20-%20DBMB%20and%20the%20Array/solution.cpp) |
+| 2218A | [The 67th Integer Problem](https://codeforces.com/contest/2218/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/2218/A%20-%20The%2067th%20Integer%20Problem/solution.cpp) |
 
 ### combinatorics
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 1674B | [Dictionary](https://codeforces.com/contest/1674/problem/B) | 800 | [C++17 (GCC 7-32)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1674/B%20-%20Dictionary/solution.cpp) |
+| 1843C | [Sum in Binary Tree](https://codeforces.com/contest/1843/problem/C) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1843/C%20-%20Sum%20in%20Binary%20Tree/solution.cpp) |
+| 1843D | [Apple Tree](https://codeforces.com/contest/1843/problem/D) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1843/D%20-%20Apple%20Tree/solution.cpp) |
 | 2072B | [Having Been a Treasurer in the Past, I Help Goblins Deceive](https://codeforces.com/contest/2072/problem/B) | 900 | [C++17 (GCC 7-32)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/2072/B%20-%20Having%20Been%20a%20Treasurer%20in%20the%20Past%2C%20I%20Help%20Goblins%20Deceive/solution.cpp) |
 | 2108A | [Permutation Warm-Up](https://codeforces.com/contest/2108/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/2108/A%20-%20Permutation%20Warm-Up/solution.cpp) |
 | 2182C | [Production of Snowmen](https://codeforces.com/contest/2182/problem/C) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/2182/C%20-%20Production%20of%20Snowmen/solution.cpp) |
@@ -182,9 +186,11 @@
 | 580C | [Kefa and Park](https://codeforces.com/contest/580/problem/C) | 1500 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/580/C%20-%20Kefa%20and%20Park/solution.cpp) |
 | 920E | [Connected Components?](https://codeforces.com/contest/920/problem/E) | 2100 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/920/E%20-%20Connected%20Components%3F/solution.cpp) |
 | 932B | [Recursive Queries](https://codeforces.com/contest/932/problem/B) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/932/B%20-%20Recursive%20Queries/solution.cpp) |
+| 977E | [Cyclic Components](https://codeforces.com/contest/977/problem/E) | 1500 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/977/E%20-%20Cyclic%20Components/solution.cpp) |
 | 1143C | [Queen](https://codeforces.com/contest/1143/problem/C) | 1400 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1143/C%20-%20Queen/solution.cpp) |
 | 1176E | [Cover it!](https://codeforces.com/contest/1176/problem/E) | 1700 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1176/E%20-%20Cover%20it!/solution.cpp) |
 | 1829D | [Gold Rush](https://codeforces.com/contest/1829/problem/D) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1829/D%20-%20Gold%20Rush/solution.cpp) |
+| 1843D | [Apple Tree](https://codeforces.com/contest/1843/problem/D) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1843/D%20-%20Apple%20Tree/solution.cpp) |
 
 ### dp
 
@@ -196,6 +202,8 @@
 | 1029B | [Creating the Contest](https://codeforces.com/contest/1029/problem/B) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1029/B%20-%20Creating%20the%20Contest/solution.cpp) |
 | 1418C | [Mortal Kombat Tower](https://codeforces.com/contest/1418/problem/C) | 1500 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1418/C%20-%20Mortal%20Kombat%20Tower/solution.cpp) |
 | 1829D | [Gold Rush](https://codeforces.com/contest/1829/problem/D) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1829/D%20-%20Gold%20Rush/solution.cpp) |
+| 1843D | [Apple Tree](https://codeforces.com/contest/1843/problem/D) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1843/D%20-%20Apple%20Tree/solution.cpp) |
+| 1945D | [Seraphim the Owl](https://codeforces.com/contest/1945/problem/D) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1945/D%20-%20Seraphim%20the%20Owl/solution.cpp) |
 | 1996C | [Sort](https://codeforces.com/contest/1996/problem/C) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1996/C%20-%20Sort/solution.cpp) |
 | 2126B | [No Casino in the Mountains](https://codeforces.com/contest/2126/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/2126/B%20-%20No%20Casino%20in%20the%20Mountains/solution.cpp) |
 | 2178B | [Impost or Sus](https://codeforces.com/contest/2178/problem/B) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/2178/B%20-%20Impost%20or%20Sus/solution.cpp) |
@@ -208,6 +216,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 920E | [Connected Components?](https://codeforces.com/contest/920/problem/E) | 2100 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/920/E%20-%20Connected%20Components%3F/solution.cpp) |
+| 977E | [Cyclic Components](https://codeforces.com/contest/977/problem/E) | 1500 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/977/E%20-%20Cyclic%20Components/solution.cpp) |
 | 1176E | [Cover it!](https://codeforces.com/contest/1176/problem/E) | 1700 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1176/E%20-%20Cover%20it!/solution.cpp) |
 
 ### games
@@ -216,6 +225,7 @@
 |---|---------|------------|----------|
 | 2123D | [Binary String Battle](https://codeforces.com/contest/2123/problem/D) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/2123/D%20-%20Binary%20String%20Battle/solution.cpp) |
 | 2183A | [Binary Array Game](https://codeforces.com/contest/2183/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/2183/A%20-%20Binary%20Array%20Game/solution.cpp) |
+| 2218A | [The 67th Integer Problem](https://codeforces.com/contest/2218/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/2218/A%20-%20The%2067th%20Integer%20Problem/solution.cpp) |
 
 ### geometry
 
@@ -232,6 +242,7 @@
 | 510C | [Fox And Names](https://codeforces.com/contest/510/problem/C) | 1600 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/510/C%20-%20Fox%20And%20Names/solution.cpp) |
 | 580C | [Kefa and Park](https://codeforces.com/contest/580/problem/C) | 1500 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/580/C%20-%20Kefa%20and%20Park/solution.cpp) |
 | 920E | [Connected Components?](https://codeforces.com/contest/920/problem/E) | 2100 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/920/E%20-%20Connected%20Components%3F/solution.cpp) |
+| 977E | [Cyclic Components](https://codeforces.com/contest/977/problem/E) | 1500 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/977/E%20-%20Cyclic%20Components/solution.cpp) |
 | 1176E | [Cover it!](https://codeforces.com/contest/1176/problem/E) | 1700 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1176/E%20-%20Cover%20it!/solution.cpp) |
 | 1418C | [Mortal Kombat Tower](https://codeforces.com/contest/1418/problem/C) | 1500 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1418/C%20-%20Mortal%20Kombat%20Tower/solution.cpp) |
 | 2172M | [Maximum Distance To Port](https://codeforces.com/contest/2172/problem/M) | 1400 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/2172/M%20-%20Maximum%20Distance%20To%20Port/solution.cpp) |
@@ -257,8 +268,11 @@
 | 1760B | [Atilla's Favorite Problem](https://codeforces.com/contest/1760/problem/B) | 800 | [C++17 (GCC 7-32)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1760/B%20-%20Atilla's%20Favorite%20Problem/solution.cpp) |
 | 1807B | [Grab the Candies](https://codeforces.com/contest/1807/problem/B) | 800 | [C++17 (GCC 7-32)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1807/B%20-%20Grab%20the%20Candies/solution.cpp) |
 | 1829C | [Mr. Perfectly Fine](https://codeforces.com/contest/1829/problem/C) | 800 | [C++17 (GCC 7-32)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1829/C%20-%20Mr.%20Perfectly%20Fine/solution.cpp) |
+| 1843A | [Sasha and Array Coloring](https://codeforces.com/contest/1843/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1843/A%20-%20Sasha%20and%20Array%20Coloring/solution.cpp) |
+| 1843B | [Long Long](https://codeforces.com/contest/1843/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1843/B%20-%20Long%20Long/solution.cpp) |
 | 1873B | [Good Kid](https://codeforces.com/contest/1873/problem/B) | 800 | [C++17 (GCC 7-32)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1873/B%20-%20Good%20Kid/solution.cpp) |
 | 1927A | [Make it White](https://codeforces.com/contest/1927/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1927/A%20-%20Make%20it%20White/solution.cpp) |
+| 1945D | [Seraphim the Owl](https://codeforces.com/contest/1945/problem/D) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1945/D%20-%20Seraphim%20the%20Owl/solution.cpp) |
 | 1996B | [Scale](https://codeforces.com/contest/1996/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1996/B%20-%20Scale/solution.cpp) |
 | 1996C | [Sort](https://codeforces.com/contest/1996/problem/C) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1996/C%20-%20Sort/solution.cpp) |
 | 2014A | [Robin Helps](https://codeforces.com/contest/2014/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/2014/A%20-%20Robin%20Helps/solution.cpp) |
@@ -293,6 +307,7 @@
 | 2194B | [Offshores](https://codeforces.com/contest/2194/problem/B) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/2194/B%20-%20Offshores/solution.cpp) |
 | 2210A | [A Simple Sequence](https://codeforces.com/contest/2210/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/2210/A%20-%20A%20Simple%20Sequence/solution.cpp) |
 | 2210B | [Simply Sitting on Chairs](https://codeforces.com/contest/2210/problem/B) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/2210/B%20-%20Simply%20Sitting%20on%20Chairs/solution.cpp) |
+| 2218B | [The 67th 6-7 Integer Problem](https://codeforces.com/contest/2218/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/2218/B%20-%20The%2067th%206-7%20Integer%20Problem/solution.cpp) |
 | 2259C | [101](https://codeforces.com/contest/2259/problem/C) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/2259/C%20-%20101/solution.cpp) |
 
 ### hashing
@@ -397,6 +412,7 @@
 | 2185C | [Shifted MEX](https://codeforces.com/contest/2185/problem/C) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/2185/C%20-%20Shifted%20MEX/solution.cpp) |
 | 2185D | [OutOfMemoryError](https://codeforces.com/contest/2185/problem/D) | 1100 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/2185/D%20-%20OutOfMemoryError/solution.cpp) |
 | 2194B | [Offshores](https://codeforces.com/contest/2194/problem/B) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/2194/B%20-%20Offshores/solution.cpp) |
+| 2218A | [The 67th Integer Problem](https://codeforces.com/contest/2218/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/2218/A%20-%20The%2067th%20Integer%20Problem/solution.cpp) |
 
 ### math
 
@@ -417,6 +433,9 @@
 | 1669C | [Odd/Even Increments](https://codeforces.com/contest/1669/problem/C) | 800 | [C++17 (GCC 7-32)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1669/C%20-%20Odd%2FEven%20Increments/solution.cpp) |
 | 1674B | [Dictionary](https://codeforces.com/contest/1674/problem/B) | 800 | [C++17 (GCC 7-32)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1674/B%20-%20Dictionary/solution.cpp) |
 | 1692F | [3SUM](https://codeforces.com/contest/1692/problem/F) | 1300 | [C++17 (GCC 7-32)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1692/F%20-%203SUM/solution.cpp) |
+| 1843B | [Long Long](https://codeforces.com/contest/1843/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1843/B%20-%20Long%20Long/solution.cpp) |
+| 1843C | [Sum in Binary Tree](https://codeforces.com/contest/1843/problem/C) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1843/C%20-%20Sum%20in%20Binary%20Tree/solution.cpp) |
+| 1843D | [Apple Tree](https://codeforces.com/contest/1843/problem/D) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1843/D%20-%20Apple%20Tree/solution.cpp) |
 | 1873B | [Good Kid](https://codeforces.com/contest/1873/problem/B) | 800 | [C++17 (GCC 7-32)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1873/B%20-%20Good%20Kid/solution.cpp) |
 | 1985B | [Maximum Multiple Sum](https://codeforces.com/contest/1985/problem/B) | 800 | [C++17 (GCC 7-32)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1985/B%20-%20Maximum%20Multiple%20Sum/solution.cpp) |
 | 1996A | [Legs](https://codeforces.com/contest/1996/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1996/A%20-%20Legs/solution.cpp) |
@@ -449,6 +468,8 @@
 | 2193A | [DBMB and the Array](https://codeforces.com/contest/2193/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/2193/A%20-%20DBMB%20and%20the%20Array/solution.cpp) |
 | 2194A | [Lawn Mower](https://codeforces.com/contest/2194/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/2194/A%20-%20Lawn%20Mower/solution.cpp) |
 | 2194B | [Offshores](https://codeforces.com/contest/2194/problem/B) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/2194/B%20-%20Offshores/solution.cpp) |
+| 2218A | [The 67th Integer Problem](https://codeforces.com/contest/2218/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/2218/A%20-%20The%2067th%20Integer%20Problem/solution.cpp) |
+| 2218B | [The 67th 6-7 Integer Problem](https://codeforces.com/contest/2218/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/2218/B%20-%20The%2067th%206-7%20Integer%20Problem/solution.cpp) |
 
 ### number theory
 
@@ -483,6 +504,7 @@
 | 1722D | [Line](https://codeforces.com/contest/1722/problem/D) | 1100 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1722/D%20-%20Line/solution.cpp) |
 | 1742B | [Increasing](https://codeforces.com/contest/1742/problem/B) | 800 | [C++17 (GCC 7-32)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1742/B%20-%20Increasing/solution.cpp) |
 | 1760A | [Medium Number](https://codeforces.com/contest/1760/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1760/A%20-%20Medium%20Number/solution.cpp) |
+| 1843A | [Sasha and Array Coloring](https://codeforces.com/contest/1843/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1843/A%20-%20Sasha%20and%20Array%20Coloring/solution.cpp) |
 | 1850A | [To My Critics](https://codeforces.com/contest/1850/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1850/A%20-%20To%20My%20Critics/solution.cpp) |
 | 1850B | [Ten Words of Wisdom](https://codeforces.com/contest/1850/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1850/B%20-%20Ten%20Words%20of%20Wisdom/solution.cpp) |
 | 1971A | [My First Sorting Problem](https://codeforces.com/contest/1971/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1971/A%20-%20My%20First%20Sorting%20Problem/solution.cpp) |
@@ -550,6 +572,8 @@
 | 580C | [Kefa and Park](https://codeforces.com/contest/580/problem/C) | 1500 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/580/C%20-%20Kefa%20and%20Park/solution.cpp) |
 | 1143C | [Queen](https://codeforces.com/contest/1143/problem/C) | 1400 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1143/C%20-%20Queen/solution.cpp) |
 | 1176E | [Cover it!](https://codeforces.com/contest/1176/problem/E) | 1700 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1176/E%20-%20Cover%20it!/solution.cpp) |
+| 1843C | [Sum in Binary Tree](https://codeforces.com/contest/1843/problem/C) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1843/C%20-%20Sum%20in%20Binary%20Tree/solution.cpp) |
+| 1843D | [Apple Tree](https://codeforces.com/contest/1843/problem/D) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1843/D%20-%20Apple%20Tree/solution.cpp) |
 
 ### two pointers
 
@@ -561,6 +585,8 @@
 | 1352E | [Special Elements](https://codeforces.com/contest/1352/problem/E) | 1500 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1352/E%20-%20Special%20Elements/solution.cpp) |
 | 1676F | [Longest Strike](https://codeforces.com/contest/1676/problem/F) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1676/F%20-%20Longest%20Strike/solution.cpp) |
 | 1692E | [Binary Deque](https://codeforces.com/contest/1692/problem/E) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1692/E%20-%20Binary%20Deque/solution.cpp) |
+| 1843A | [Sasha and Array Coloring](https://codeforces.com/contest/1843/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1843/A%20-%20Sasha%20and%20Array%20Coloring/solution.cpp) |
+| 1843B | [Long Long](https://codeforces.com/contest/1843/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/1843/B%20-%20Long%20Long/solution.cpp) |
 | 2094D | [Tung Tung Sahur](https://codeforces.com/contest/2094/problem/D) | 1100 | [C++17 (GCC 7-32)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/2094/D%20-%20Tung%20Tung%20Sahur/solution.cpp) |
 | 2185D | [OutOfMemoryError](https://codeforces.com/contest/2185/problem/D) | 1100 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/2185/D%20-%20OutOfMemoryError/solution.cpp) |
 | 2193D | [Monster Game](https://codeforces.com/contest/2193/problem/D) | 1100 | [C++23 (GCC 14-64, msys2)](https://github.com/Barnabee-hub/Codeforces-Solutions/blob/HEAD/2193/D%20-%20Monster%20Game/solution.cpp) |

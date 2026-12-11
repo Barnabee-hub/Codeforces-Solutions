@@ -1,17 +1,69 @@
-<h2><a href="https://codeforces.com/contest/920/problem/E" target="_blank" rel="noopener noreferrer">920E — Connected Components?</a></h2>
-
-| | |
-|---|---|
-| **Difficulty** | 2100 |
-| **Language** | C++23 (GCC 14-64, msys2) |
-| **Verdict** | ✅ Accepted |
-| **Problem Link** | [Codeforces 920E](https://codeforces.com/contest/920/problem/E) |
-
-## Topics
-`data structures` `dfs and similar` `dsu` `graphs`
-
----
-
-## Problem Statement
-
-<div class="header"><div class="title">E. Connected Components?</div><div class="time-limit"><div class="property-title">time limit per test</div>2 seconds</div><div class="memory-limit"><div class="property-title">memory limit per test</div>256 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><p>You are given an undirected graph consisting of <span class="tex-span"><i>n</i></span> vertices and <img align="middle" class="tex-formula" src="https://espresso.codeforces.com/674d9858011b0046ef87a26aa39f2b9cac65bfac.png" style="max-width: 100.0%;max-height: 100.0%;"> edges. Instead of giving you the edges that exist in the graph, we give you <span class="tex-span"><i>m</i></span> unordered pairs (<span class="tex-span"><i>x</i>, <i>y</i></span>) such that there is no edge between <span class="tex-span"><i>x</i></span> and <span class="tex-span"><i>y</i></span>, and if some pair of vertices is not listed in the input, then there is an edge between these vertices.</p><p>You have to find the number of connected components in the graph and the size of each component. A connected component is a set of vertices <span class="tex-span"><i>X</i></span> such that for every two vertices from this set there exists at least one path in the graph connecting these vertices, but adding any other vertex to <span class="tex-span"><i>X</i></span> violates this rule.</p></div><div class="input-specification"><div class="section-title">Input</div><p>The first line contains two integers <span class="tex-span"><i>n</i></span> and <span class="tex-span"><i>m</i></span> (<span class="tex-span">1 ≤ <i>n</i> ≤ 200000</span>, <img align="middle" class="tex-formula" src="https://espresso.codeforces.com/281a6739c6f74c0372a4f47d5c23a7f33b6f01d3.png" style="max-width: 100.0%;max-height: 100.0%;">).</p><p>Then <span class="tex-span"><i>m</i></span> lines follow, each containing a pair of integers <span class="tex-span"><i>x</i></span> and <span class="tex-span"><i>y</i></span> (<span class="tex-span">1 ≤ <i>x</i>, <i>y</i> ≤ <i>n</i></span>, <span class="tex-span"><i>x</i> ≠ <i>y</i></span>) denoting that <span class="tex-font-style-bf">there is no edge</span> between <span class="tex-span"><i>x</i></span> and <span class="tex-span"><i>y</i></span>. Each pair is listed at most once; (<span class="tex-span"><i>x</i>, <i>y</i></span>) and (<span class="tex-span"><i>y</i>, <i>x</i></span>) are considered the same (so they are never listed in the same test). If some pair of vertices is not listed in the input, then there <span class="tex-font-style-bf">exists</span> an edge between those vertices. </p></div><div class="output-specification"><div class="section-title">Output</div><p>Firstly print <span class="tex-span"><i>k</i></span> — the number of connected components in this graph.</p><p>Then print <span class="tex-span"><i>k</i></span> integers — the sizes of components. You should output these integers in non-descending order.</p></div><div class="sample-tests"><div class="section-title">Example</div><div class="sample-test"><div class="input"><div class="title">Input<div title="Copy" data-clipboard-target="#id007542627318235733" id="id00718091518343532" class="input-output-copier">Copy</div></div><pre id="id007542627318235733">5 5<br>1 2<br>3 4<br>3 2<br>4 2<br>2 5<br></pre></div><div class="output"><div class="title">Output<div title="Copy" data-clipboard-target="#id005805680128554432" id="id00615756601438126" class="input-output-copier">Copy</div></div><pre id="id005805680128554432">2<br>1 4 </pre></div></div></div>
+#include<iostream>
+#include<vector>
+#include<unordered_set>
+using namespace std;
+ 
+struct solution {
+    int n,m; int num=0;
+    vector<vector<int>>adj;
+    unordered_set<int>unvisited;
+    solution( int n, int m ) : n(n) , m(m) {
+        adj.resize(n+1);
+        for( int I=1 ; I<=n ; I++ ) unvisited.insert(I);
+    }
+    
+    void init() {
+        for ( int I=0 ; I<m ; I++ ) {
+            int from,to; cin>>from>>to;
+            adj[from].push_back(to);
+            adj[to].push_back(from);
+        }
+        
+        for( int I=1 ; I<=n ; I++ ) {
+           sort( adj[I].begin(),adj[I].end());
+    }
+    
+   } 
+    void dfs(int node) {
+    
+    unvisited.erase(node);
+    num++;
+ 
+    vector<int>to_visit;
+    for (int I : unvisited)
+        if (! binary_search(adj[node].begin(),adj[node].end(),I) )
+            to_visit.push_back(I);
+            
+    for( int I: to_visit ) unvisited.erase(I);       
+ 
+    for (int I : to_visit)
+        dfs(I);
+      }
+    
+         
+            
+    void ans () {
+       init();
+       vector<int>ans;
+       for( int I=1 ; I<=n ; I++ ){
+           num*=0;
+           if( unvisited.count(I) == 0 ) continue;
+           dfs(I);
+           ans.push_back(num);
+       }
+       
+       sort(ans.begin(),ans.end());
+       cout<<ans.size()<<"
+";
+       for( int sol : ans ) cout<<sol<<" ";
+    }   
+           
+    };
+ 
+int main()
+{
+    int n,m; cin>>n>>m;
+    solution sol(n,m);
+    sol.ans();
+    return 0;
+}

@@ -1,4 +1,5 @@
 # Codeforces Solutions
+Link to my profile: [My Codeforces Profile](https://codeforces.com/profile/mugishabarnabee).
 
 > Solutions to problems from [Codeforces](https://codeforces.com/), organized by contest.
 
